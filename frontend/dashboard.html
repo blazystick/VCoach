@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Analizlerim | NOKTA</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbar"></div>
+
+  <section class="page-section container">
+    <h1 class="section-title">Yeni analiz</h1>
+
+    <div class="hud-border card">
+      <div class="type-toggle">
+        <button id="typeClipBtn" type="button">Kısa klip (≤ 150MB)</button>
+        <button id="typeFullBtn" type="button">Tam maç (≤ 500MB)</button>
+      </div>
+
+      <input type="file" id="videoFile" accept="video/*" />
+
+      <p class="form-error" id="uploadError"></p>
+      <p class="form-notice" id="uploadNote"></p>
+
+      <button id="uploadBtn" class="btn btn-primary" style="width:100%;margin-top:8px;">
+        Yükle ve analiz et
+      </button>
+    </div>
+
+    <h2 class="section-title" style="margin-top:56px;">Geçmiş analizlerin</h2>
+    <div id="videoList"></div>
+  </section>
+
+  <script type="module" src="js/dashboard.js"></script>
+</body>
+</html>

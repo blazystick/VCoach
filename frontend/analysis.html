@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Analiz | NOKTA</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbar"></div>
+
+  <section class="page-section container">
+    <h1 id="videoTitle" style="font-size:26px;margin-bottom:4px;">Yükleniyor...</h1>
+    <p id="videoDate" style="font-size:14px;color:var(--ink-muted);margin-bottom:32px;"></p>
+
+    <div class="analysis-grid">
+      <div id="analysisContent"></div>
+
+      <div id="chatPanel" class="chat-panel" style="display:none;">
+        <div class="chat-header">
+          <div style="font-weight:600;">Koçla konuş</div>
+          <div class="sub">Bu analiz hakkında soru sor</div>
+        </div>
+        <div id="chatMessages" class="chat-messages"></div>
+        <div class="chat-input-row">
+          <input type="text" id="chatInput" placeholder="Bir şey sor..." />
+          <button id="chatSendBtn">Gönder</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script type="module" src="js/analysis.js"></script>
+</body>
+</html>

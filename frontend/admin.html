@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin Panel | NOKTA</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbar"></div>
+
+  <section class="page-section container">
+    <div id="adminLoading" class="loading-note">Yetki kontrol ediliyor...</div>
+
+    <div id="adminContent" style="display:none;">
+      <h1 class="section-title">Admin Panel</h1>
+
+      <div class="stat-grid" id="adminStats"></div>
+
+      <h2 class="section-title">Kullanıcılar</h2>
+      <div class="user-table" id="adminUsers"></div>
+    </div>
+  </section>
+
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>
